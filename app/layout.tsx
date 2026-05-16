@@ -4,7 +4,7 @@ import Footer from "@/components/Footer";
 import type { ReactNode } from "react";
 
 export const metadata = {
-  title: "Local Fire Department",
+  title: "Reserve Volunteer Fire Department",
   description: "Serving and protecting our community",
 };
 
